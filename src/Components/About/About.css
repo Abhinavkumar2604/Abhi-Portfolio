@@ -1,0 +1,88 @@
+/* ===== About Section ===== */
+.about-section {
+  width: 100%;
+  padding: 80px 5%;
+  background-color: rgb(255, 251, 0); /* Yellow background */
+  color: #000000; /* Black text */
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.about-container {
+  max-width: 1000px;
+  text-align: center;
+}
+
+/* Heading */
+.about-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  position: relative;
+  display: inline-block;
+}
+
+.about-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: #000;
+  margin: 10px auto 0 auto;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.about-title:hover::after {
+  width: 120px; /* Hover animation for underline */
+}
+
+/* Description */
+.about-text {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 50px;
+}
+
+/* Projects Grid */
+.about-projects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.project-card {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 20px 25px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+  background-color: #ffe933; /* Slight bright yellow on hover */
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .about-title {
+    font-size: 2.5rem;
+  }
+
+  .about-text {
+    font-size: 1rem;
+  }
+
+  .project-card {
+    width: 100%;
+    text-align: center;
+  }
+}

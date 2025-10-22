@@ -1,0 +1,80 @@
+/* ===== Skills Section ===== */
+.skills-section {
+  width: 100%;
+  min-height: 80vh;
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 60px;
+      padding-bottom: 5%;
+  overflow: hidden;
+}
+
+.skills-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: rgb(255, 251, 0);
+  margin-bottom: 50px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== Infinite Scroll Animation ===== */
+.skills-slider {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.skills-track {
+  display: flex;
+  gap: 60px;
+  width: max-content;
+  animation: scrollLeft 60s linear infinite; /* Slow & smooth */
+}
+
+/* Moves icons slowly from right to left */
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* ===== Individual Icons ===== */
+.skill-icon {
+  font-size: 4rem;
+  margin: 0 40px;
+  transition: transform 0.4s ease, color 0.3s ease;
+}
+
+.skill-icon:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 20px rgb(255, 251, 0));
+}
+
+/* ===== Icon Colors ===== */
+.html { color: #e34c26; }
+.css { color: #264de4; }
+.js { color: #f0db4f; }
+.react { color: #61dbfb; }
+.python { color: #3776ab; }
+.mysql { color: #00758f; }
+.mongo { color: #4db33d; }
+.github { color: #fff; }
+.vscode { color: #0078d7; }
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  .skill-icon {
+    font-size: 3rem;
+    margin: 0 25px;
+  }
+
+  .skills-track {
+    animation: scrollLeft 80s linear infinite; /* even slower for small screens */
+  }
+}
